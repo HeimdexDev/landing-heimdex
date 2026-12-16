@@ -141,7 +141,7 @@ export default function Footer() {
                     aria-label={s.label}
                     className="flex h-8 w-8 items-center justify-center rounded-full bg-mist text-ink-sub transition-colors hover:bg-[#E5E8EB] hover:text-ink"
                   >
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                       <path d={s.path} />
                     </svg>
                   </a>
